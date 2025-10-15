@@ -1,0 +1,10 @@
+warehouse_id,warehouse_number,warehouse_name,warehouse_address,warehouse_city,warehouse_city_state,warehouse_state,warehouse_zip,warehouse_zone,warehouse_total_square_footage
+1,W001,Brianfurt Warehouse,"Unit 1552 Box 0806, DPO AP 38752",East Katherinefort,Maryland,AL,51405,West,49053.34
+2,W002,Johnland Warehouse,"084 Jodi Union Suite 559, Louisville, OR 94491",South Craig,Rhode Island,WA,43661,West,24905.86
+3,W003,West Nancyfort Warehouse,"25282 Julie Ville Suite 260, Lake Jacqueline, GU 27471",East Christopher,Nevada,NJ,12181,West,37229.55
+4,W004,Harristown Warehouse,"33448 Antonio Landing, Sanfordview, FL 37218",Kaylaville,Idaho,OK,21807,South,25143.58
+5,W005,East Samantha Warehouse,"93117 Clayton Cape Apt. 526, Kevinport, AL 43876",New Martha,Alaska,AL,23736,North,44702.57
+6,W006,New Kellyberg Warehouse,"83557 Shaw Ports, Tanyaport, WY 85591",Brandonberg,Indiana,PA,87068,South,41666.14
+7,W007,Angelamouth Warehouse,"5170 Grant Course Apt. 888, Daymouth, DC 45042",Kaylafort,Pennsylvania,MS,92535,West,44278.83
+8,W008,Ritaburgh Warehouse,"5212 Katie Stravenue, Andrewstad, IN 72540",Devonfort,New York,MN,88310,North,44454.08
+9,W009,Lake Reneeport Warehouse,"95825 Hernandez Walk Apt. 876, Lake Brandiland, AS 79631",Port April,Indiana,AS,64501,West,33389.16

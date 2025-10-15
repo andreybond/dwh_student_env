@@ -1,0 +1,4 @@
+inv_trans_type_id,inv_trans_type_description
+1,Return
+2,Delivery
+3,Adjustment

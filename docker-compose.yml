@@ -1,0 +1,38 @@
+version: '3.8'
+services:
+  pgsql:
+    image: postgres:17
+    container_name: student_env_pgsql
+    env_file:
+      - .env
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./resources:/docker-entrypoint-initdb.d
+    ports:
+      - "50433:5432"   # Host port 50433 mapped to container's 5432
+    networks:
+      - dataprep_network
+
+  student_env:
+    build: .
+    container_name: student_env
+    volumes:
+      - .:/workspace
+      - ./resources:/workspace/resources
+    working_dir: /workspace
+    ports:
+      - "8000:8000"  # Optional, if needed for development servers
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env
+    tty: true            # Keep container running
+    stdin_open: true     # Keep STDIN open for interactive development
+    networks:
+      - dataprep_network
+
+volumes:
+  pgdata:
+
+networks:
+  dataprep_network:

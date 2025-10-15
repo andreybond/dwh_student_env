@@ -1,0 +1,5 @@
+payment_method_id,payment_method_description,payment_method_group
+1,Mobile Payment,Physical
+2,Mobile Payment,Physical
+3,Credit Card,Electronic
+4,Debit Card,Physical
